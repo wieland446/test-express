@@ -66,6 +66,7 @@ export default {
   align-items: center;
   justify-content: center;
   z-index: 100;
+  overflow: hidden;
 }
 
 .el-modal-shimmer {

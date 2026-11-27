@@ -77,6 +77,11 @@ Then start all services with Docker:
 docker compose up
 ```
 
+If only frontend neeeds to be updated
+```
+docker compose up -d --build frontend
+```
+
 Visit [http://localhost:8080](http://localhost:8080).
 
 ### Rebuild after code changes
